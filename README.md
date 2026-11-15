@@ -1,5 +1,12 @@
 # roam-tui
 
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> I moved my notes from Roam Research to [outl](https://outl.app/), so I don't use roam-tui anymore and won't keep working on it. No new features, no bug fixes, no releases.
+>
+> The code is MIT. If you still use it, feel free to fork it and keep it going.
+
 [![Docs](https://img.shields.io/badge/docs-roam--tui.avelino.run-blue)](https://roam-tui.avelino.run)
 [![Crates.io](https://img.shields.io/crates/v/roam-sdk)](https://crates.io/crates/roam-sdk)
 [![npm](https://img.shields.io/npm/v/roam-tui)](https://www.npmjs.com/package/roam-tui)
